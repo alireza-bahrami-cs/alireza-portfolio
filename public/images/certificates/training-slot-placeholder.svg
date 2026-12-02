@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-label="Technical Training Certificate Slot">
+  <rect width="800" height="560" fill="#f4f4f5"/>
+  <rect x="28" y="28" width="744" height="504" rx="12" fill="#ffffff" stroke="#d4d4d8" stroke-width="2"/>
+  <rect x="56" y="56" width="688" height="448" rx="8" fill="none" stroke="#e4e4e7" stroke-dasharray="6 6" stroke-width="1.5"/>
+  <text x="400" y="138" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#52525b">CERTIFICATE GALLERY SLOT</text>
+  <text x="400" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" fill="#09090b">Technical Course Certificate</text>
+  <text x="400" y="258" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#3f3f46">Add verified course or workshop certificates here</text>
+  <text x="400" y="302" text-anchor="middle" font-family="Tahoma, system-ui, sans-serif" font-size="18" fill="#3f3f46">جایگاه گواهینامه‌های دوره‌های تخصصی پس از تایید</text>
+  <line x1="180" y1="355" x2="620" y2="355" stroke="#e4e4e7" stroke-width="1.5"/>
+  <text x="400" y="400" text-anchor="middle" font-family="monospace" font-size="14" fill="#09090b">src/data/certificates.ts</text>
+</svg>

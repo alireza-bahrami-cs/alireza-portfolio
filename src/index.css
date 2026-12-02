@@ -1,0 +1,187 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display-en: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+    --font-body-en: "Plus Jakarta Sans", "Vazirmatn", system-ui, -apple-system, sans-serif;
+    --font-fa: "Vazirmatn", "Tahoma", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", "Vazirmatn", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    /* Swiss Architectural Paper & Signal Vermilion Palette */
+    --bg-canvas: #f4f3ef;
+    --bg-surface: #ffffff;
+    --bg-subtle: #ebe9e2;
+    --bg-inverted: #101113;
+    --text-primary: #101113;
+    --text-secondary: #2e3036;
+    --text-muted: #55575e;
+    --text-inverted: #f4f3ef;
+    --border-hairline: #d6d3ca;
+    --border-strong: #101113;
+    --accent: #c83219;
+    --accent-hover: #a82712;
+    --accent-text: #b82c15;
+    --accent-soft: rgba(200, 50, 25, 0.08);
+    --grid-line: rgba(16, 17, 19, 0.045);
+
+    /* Motion Timing Tokens */
+    --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+    --duration-fast: 150ms;
+    --duration-medium: 280ms;
+  }
+
+  .dark {
+    --bg-canvas: #0b0c0e;
+    --bg-surface: #121418;
+    --bg-subtle: #181a20;
+    --bg-inverted: #f4f3ef;
+    --text-primary: #f3f2ee;
+    --text-secondary: #d4d3ce;
+    --text-muted: #9c9ea6;
+    --text-inverted: #0b0c0e;
+    --border-hairline: #262930;
+    --border-strong: #e4e3de;
+    --accent: #d93c22;
+    --accent-hover: #c03119;
+    --accent-text: #ff7157;
+    --accent-soft: rgba(240, 82, 54, 0.12);
+    --grid-line: rgba(243, 242, 238, 0.04);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+
+  html[lang="fa"] body {
+    font-family: var(--font-fa);
+  }
+
+  html[lang="en"] body {
+    font-family: var(--font-body-en);
+  }
+
+  html[lang="en"] h1,
+  html[lang="en"] h2,
+  html[lang="en"] h3,
+  html[lang="en"] .font-display {
+    font-family: var(--font-display-en);
+  }
+
+  html[lang="fa"] h1,
+  html[lang="fa"] h2,
+  html[lang="fa"] h3,
+  html[lang="fa"] .font-display {
+    font-family: var(--font-fa);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  [dir="rtl"] .font-mono,
+  [dir="rtl"] [class*="tracking-"] {
+    letter-spacing: 0 !important;
+  }
+
+  [dir="rtl"] [dir="ltr"] {
+    letter-spacing: 0.04em !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+
+    .reveal-section {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+}
+
+/* Architectural hairline grid backdrop */
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle scroll-triggered section entrance (compositor-only, zero-latency fallback) */
+.reveal-section {
+  transition:
+    opacity var(--duration-medium) var(--ease-editorial),
+    transform var(--duration-medium) var(--ease-editorial);
+}
+
+.reveal-section[data-visible="false"] {
+  opacity: 0.92;
+  transform: translateY(10px);
+}
+
+.reveal-section[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Print Stylesheet for A4 CV (/cv/fa/ and /cv/en/) */
+@page {
+  size: A4 portrait;
+  margin: 12mm 14mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #09090b !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .cv-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #09090b !important;
+  }
+
+  .cv-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: #09090b !important;
+    text-decoration: none !important;
+  }
+}

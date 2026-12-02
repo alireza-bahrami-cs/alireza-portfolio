@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-label="Reported Entrance Exam Rank 1016 Placeholder">
+  <rect width="800" height="560" fill="#f4f4f5"/>
+  <rect x="28" y="28" width="744" height="504" rx="12" fill="#ffffff" stroke="#d4d4d8" stroke-width="2"/>
+  <rect x="56" y="56" width="688" height="448" rx="8" fill="none" stroke="#e4e4e7" stroke-dasharray="6 6" stroke-width="1.5"/>
+  <text x="400" y="138" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1d4ed8">REPORTED RESULT — PENDING OFFICIAL SCAN</text>
+  <text x="400" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="700" fill="#09090b">Rank 1,016</text>
+  <text x="400" y="262" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#27272a">Associate Degree Computer Entrance Exam (1405 SH / 2026)</text>
+  <text x="400" y="305" text-anchor="middle" font-family="Tahoma, system-ui, sans-serif" font-size="20" fill="#3f3f46">رتبه ۱۰۱۶ کنکور کاردانی کامپیوتر سال ۱۴۰۵</text>
+  <line x1="180" y1="355" x2="620" y2="355" stroke="#e4e4e7" stroke-width="1.5"/>
+  <text x="400" y="400" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#52525b">Replace with redacted official score sheet in:</text>
+  <text x="400" y="428" text-anchor="middle" font-family="monospace" font-size="14" fill="#09090b">public/images/certificates/entrance-exam-1405.jpg</text>
+  <text x="400" y="470" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#71717a">Redact National ID, address, and private QR codes before committing.</text>
+</svg>
